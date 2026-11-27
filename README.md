@@ -2,6 +2,12 @@
 
 한눈 Android 앱이 Google Play의 인앱 리뷰 카드를 과도하지 않게 요청하도록 공통 정책과 생명주기 연결을 제공하는 AAR입니다.
 
+## 관련 한눈 공통 모듈
+
+- [Hannun AdMob for Android](https://github.com/softm/hannun-admob-android) — UMP 동의, 공통 광고 지면과 광고 생명주기
+- [Hannun In-App Update for Android](https://github.com/softm/hannun-in-app-update-android) — Google Play 인앱 업데이트 정책과 생명주기
+- [한눈·해요 공통 계정·보관소 웹 플랫폼](https://github.com/softm/softm.github.io/tree/main/services/suite-platform) — 공통 SNS 로그인과 사이트별 암호화 보관소
+
 ## 공통 정책
 
 - Google Play 설치본의 Release 빌드에서만 동작
